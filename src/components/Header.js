@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef, useLayoutEffect } from "react";
 import { createPortal } from "react-dom";
 import { Link, NavLink, useNavigate } from "react-router-dom";
+import defaultAvatar from "../images/default_avatar.png";
 import {
   Sun,
   Moon,
@@ -44,8 +45,13 @@ const roleLabels = {
 };
 
 const getPhotoSrc = (photo) => {
-  if (!photo) return null;
-  if (photo.startsWith("http")) return photo;
+  
+  if (!photo) return defaultAvatar;
+
+  if (photo.startsWith("http")) {
+    return photo;
+  }
+
   return uploadUrl(photo);
 };
 
@@ -322,7 +328,7 @@ const Header = () => {
             {user ? (
               <>
                 <div className="mobile-action-btn user-btn">
-                  <img src={getPhotoSrc(user.photo) || avatarFallback} alt="" className="mobile-user-photo" />
+                  <img src={getPhotoSrc(user.photo)} alt="" className="mobile-user-photo" />
                   <span>{user.name}</span>
                 </div>
                 {isStaff(user) && (
