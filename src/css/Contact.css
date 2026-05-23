@@ -1,0 +1,19 @@
+.contact-page {
+  min-height: 80vh;
+}
+
+.contact-page .display-5,
+.contact-page .lead {
+  color: var(--app-text);
+}
+
+.contact-page .lead.text-muted {
+  color: var(--app-text-muted) !important;
+}
+
+.contact-form {
+  background: var(--app-surface-glass);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--app-border);
+  color: var(--app-text);
+}

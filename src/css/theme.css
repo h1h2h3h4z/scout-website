@@ -1,0 +1,210 @@
+/* Professional scout troop theme — restrained palette */
+:root {
+  --app-bg-deep: #0e1218;
+  --app-bg-mid: #141b24;
+  --app-bg-accent: #1a2430;
+  --app-gradient: linear-gradient(180deg, #121820 0%, #0e1218 100%);
+  --app-surface: #161e28;
+  --app-surface-glass: rgba(22, 30, 40, 0.92);
+  --app-surface-elevated: #1c2632;
+  --app-border: rgba(148, 163, 184, 0.12);
+  --app-border-strong: rgba(21, 128, 61, 0.45);
+  --app-text: #e8edf2;
+  --app-text-muted: #8b9aab;
+  --app-text-dim: #5c6b7a;
+  --app-primary: #22a055;
+  --app-primary-dark: #15803d;
+  --app-primary-hover: #1a8f4a;
+  --app-primary-glow: rgba(34, 160, 85, 0.2);
+  --app-accent-gold: #b8952e;
+  --app-danger: #dc6b6b;
+  --app-radius: 10px;
+  --app-radius-lg: 14px;
+  --app-shadow: 0 4px 24px rgba(0, 0, 0, 0.25);
+  --app-font: 'Cairo', 'Segoe UI', system-ui, sans-serif;
+  --header-height: 4.25rem;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.spin-icon {
+  animation: spin 1s linear infinite;
+  color: var(--app-primary);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--app-font);
+  background: var(--app-bg-deep);
+  color: var(--app-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--app-gradient);
+}
+
+.app-main {
+  flex: 1;
+  position: relative;
+}
+
+.app-page {
+  min-height: calc(100vh - var(--header-height, 4.25rem));
+  padding: 2rem 0 4rem;
+  color: var(--app-text);
+}
+
+.app-page .text-muted,
+.app-page .text-secondary {
+  color: var(--app-text-muted) !important;
+}
+
+.glass-panel {
+  background: var(--app-surface-glass);
+  border: 1px solid var(--app-border);
+  border-radius: var(--app-radius);
+  box-shadow: var(--app-shadow);
+}
+
+.glass-panel--elevated {
+  background: var(--app-surface-elevated);
+  border-color: var(--app-border);
+}
+
+.app-shell .card {
+  background: var(--app-surface-glass);
+  border: 1px solid var(--app-border);
+  color: var(--app-text);
+}
+
+.app-shell .card-header,
+.app-shell .card-footer {
+  background: rgba(0, 0, 0, 0.2);
+  border-color: var(--app-border);
+  color: var(--app-text);
+}
+
+.app-shell .list-group-item {
+  background: transparent;
+  border-color: var(--app-border);
+  color: var(--app-text);
+}
+
+.app-shell .table {
+  color: var(--app-text);
+  --bs-table-bg: transparent;
+  --bs-table-hover-bg: rgba(34, 160, 85, 0.06);
+}
+
+.app-shell .form-control,
+.app-shell .form-select {
+  background: var(--app-bg-mid);
+  border-color: var(--app-border);
+  color: var(--app-text);
+  border-radius: var(--app-radius);
+}
+
+.app-shell .form-control:focus,
+.app-shell .form-select:focus {
+  background: var(--app-surface-elevated);
+  border-color: var(--app-primary);
+  color: var(--app-text);
+  box-shadow: 0 0 0 3px var(--app-primary-glow);
+}
+
+.app-shell .form-label {
+  color: var(--app-text-muted);
+  font-weight: 500;
+}
+
+.app-shell .btn-link {
+  color: var(--app-primary);
+}
+
+.app-shell .modal-content {
+  background: var(--app-surface);
+  border: 1px solid var(--app-border);
+  color: var(--app-text);
+  border-radius: var(--app-radius-lg);
+}
+
+.app-shell .modal-header,
+.app-shell .modal-footer {
+  border-color: var(--app-border);
+}
+
+.app-shell .alert-success {
+  background: rgba(34, 160, 85, 0.12);
+  border-color: var(--app-border-strong);
+  color: #b8e6c8;
+}
+
+.app-shell .alert-danger {
+  background: rgba(220, 107, 107, 0.1);
+  border-color: rgba(220, 107, 107, 0.3);
+  color: #f0c4c4;
+}
+
+.app-shell .form-alert-banner {
+  background: rgba(220, 107, 107, 0.1) !important;
+  border: 1px solid rgba(220, 107, 107, 0.3) !important;
+  color: #f0c4c4 !important;
+}
+
+.app-shell .form-alert-banner.alert-success {
+  background: rgba(34, 160, 85, 0.12) !important;
+  border-color: var(--app-border-strong) !important;
+  color: #b8e6c8 !important;
+}
+
+.scout-toast-container {
+  z-index: 10100 !important;
+}
+
+.scout-toast {
+  font-family: var(--app-font) !important;
+  border-radius: var(--app-radius) !important;
+  background: var(--app-surface) !important;
+  border: 1px solid var(--app-border) !important;
+}
+
+.app-shell a:not(.ui-btn):not(.nav-link):not(.btn):not(.brand) {
+  color: var(--app-primary);
+}
+
+.app-shell .btn-success {
+  background: var(--app-primary-dark);
+  border: none;
+  font-weight: 600;
+}
+
+.app-shell .btn-success:hover {
+  background: var(--app-primary-hover);
+  border: none;
+}
+
+.app-shell .btn-outline-success {
+  border-color: var(--app-border-strong);
+  color: var(--app-primary);
+}
+
+.app-shell .btn-outline-success:hover {
+  background: rgba(34, 160, 85, 0.1);
+  border-color: var(--app-primary);
+  color: var(--app-primary);
+}

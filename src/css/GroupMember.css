@@ -1,0 +1,318 @@
+/* Main Container — nested in app-page */
+.group-members-page .group-members-container {
+    padding: 0;
+    min-height: auto;
+    background: transparent;
+    font-family: var(--app-font);
+  }
+
+.group-members-container {
+    padding: 0;
+    min-height: auto;
+    background: transparent;
+    font-family: var(--app-font);
+  }
+  
+  /* Group Header */
+  .group-header {
+    text-align: center;
+    margin-bottom: 3rem;
+    position: relative;
+  }
+  
+  .group-title {
+    color: #fff;
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+    display: inline-block;
+    position: relative;
+  }
+  
+  .title-highlight {
+    color: var(--app-primary);
+    font-weight: 700;
+  }
+  
+  .member-count-badge {
+    display: inline-block;
+    background: rgba(74, 222, 128, 0.15);
+    color: var(--app-primary);
+    padding: 0.3rem 1.2rem;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    margin-top: 0.5rem;
+    border: 1px solid rgba(74, 222, 128, 0.3);
+  }
+  
+  .count-number {
+    font-weight: bold;
+    margin-left: 0.3rem;
+  }
+  
+  /* Members Grid */
+  .members-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2rem;
+    padding: 1rem;
+  }
+  
+  /* Member Card */
+  .member-card {
+    position: relative;
+    background: var(--app-surface-glass);
+    border-radius: var(--app-radius);
+    padding: 1.5rem;
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--app-border);
+    transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+    overflow: hidden;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+  }
+  
+  .member-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--app-shadow);
+    border-color: var(--app-border-strong);
+  }
+  
+  .card-glass-layer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.05) 0%,
+      rgba(255, 255, 255, 0) 60%
+    );
+    z-index: -1;
+  }
+  
+  .card-particle-effect {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(
+      circle at center,
+      rgba(74, 222, 128, 0.1) 0%,
+      transparent 70%
+    );
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: -1;
+  }
+  
+  .member-card:hover .card-particle-effect {
+    opacity: 1;
+  }
+  
+  /* Member Photo */
+  .member-photo-container {
+    position: relative;
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 1.5rem;
+  }
+  
+  .member-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    z-index: 2;
+    position: relative;
+    transition: all 0.4s ease;
+    border: 3px solid var(--app-border-strong);
+  }
+  
+  .member-card:hover .member-photo {
+    transform: scale(1.08);
+    border-color: var(--app-primary);
+    box-shadow: 0 0 20px var(--app-primary-glow);
+  }
+  
+  .photo-glow {
+    position: absolute;
+    top: -5px;
+    left: -5px;
+    right: -5px;
+    bottom: -5px;
+    border-radius: 50%;
+    background: radial-gradient(
+      circle at center,
+      rgba(74, 222, 128, 0.4) 0%,
+      transparent 70%
+    );
+    z-index: 1;
+    animation: pulse 2s infinite;
+  }
+  
+  @keyframes pulse {
+    0% { opacity: 0.6; transform: scale(0.95); }
+    50% { opacity: 0.9; transform: scale(1.05); }
+    100% { opacity: 0.6; transform: scale(0.95); }
+  }
+  
+  /* Member Info */
+  .member-info {
+    color: #fff;
+    margin-bottom: 1.5rem;
+  }
+  
+  .member-name {
+    text-align: center;
+    margin-bottom: 1.2rem;
+    font-size: 1.4rem;
+    color: #f4e1c1;
+    font-weight: 600;
+  }
+  
+  .info-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.8rem;
+    padding-bottom: 0.8rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  
+  .info-icon {
+    margin-left: 0.8rem;
+    font-size: 1.1rem;
+    color: var(--app-primary);
+  }
+  
+  .info-value {
+    font-size: 0.95rem;
+    color: #e2e2e2;
+  }
+  
+  .age-badge {
+    display: inline-block;
+    background: rgba(244, 225, 193, 0.2);
+    color: #f4e1c1;
+    padding: 0.2rem 0.6rem;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    margin-right: 0.5rem;
+  }
+  
+  /* Member Actions */
+  .member-actions {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+  }
+  
+  .action-btn {
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  
+  .action-btn i {
+    font-size: 0.9rem;
+  }
+  
+  .edit-btn {
+    background: rgba(74, 222, 128, 0.2);
+    color: var(--app-primary);
+    border: 1px solid rgba(74, 222, 128, 0.3);
+  }
+  
+  .edit-btn:hover {
+    background: rgba(74, 222, 128, 0.3);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(74, 222, 128, 0.2);
+  }
+  
+  .delete-btn {
+    background: rgba(244, 107, 107, 0.2);
+    color: #f46b6b;
+    border: 1px solid rgba(244, 107, 107, 0.3);
+  }
+  
+  .delete-btn:hover {
+    background: rgba(244, 107, 107, 0.3);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(244, 107, 107, 0.2);
+  }
+  
+  /* Empty State */
+  .no-members-message {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 300px;
+  }
+  
+  .empty-state {
+    text-align: center;
+    color: rgba(255, 255, 255, 0.7);
+    max-width: 400px;
+  }
+  
+  .empty-icon {
+    font-size: 3rem;
+    color: rgba(74, 222, 128, 0.5);
+    margin-bottom: 1rem;
+  }
+  
+  .empty-state h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    color: #fff;
+  }
+  
+  .empty-state p {
+    font-size: 1rem;
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .group-title {
+      font-size: 1.8rem;
+    }
+    
+    .members-grid {
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    }
+  }
+  /* Animated Background Gradient */
+.group-members-container {
+    background: linear-gradient(-45deg, #0f172a, #1e3a8a, #0f172a, #1e3a8a);
+    background-size: 400% 400%;
+    animation: gradientShift 15s ease infinite;
+  }
+  
+  @keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+  
+  /* Optional: Custom Scrollbar */
+  .members-grid::-webkit-scrollbar {
+    height: 8px;
+  }
+  .members-grid::-webkit-scrollbar-thumb {
+    background: rgba(74, 222, 128, 0.3);
+    border-radius: 10px;
+  }
+  
+  /* Button Bounce on Hover */
+  .action-btn:hover {
+    transform: scale(1.05);
+  }
+  

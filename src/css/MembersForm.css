@@ -1,0 +1,4 @@
+/* Groups page — uses app theme via ui.css; legacy overrides only */
+.members-form-page {
+  /* inherits .app-page from PageLayout */
+}

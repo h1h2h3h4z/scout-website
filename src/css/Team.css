@@ -1,0 +1,43 @@
+.team-page {
+  min-height: 80vh;
+}
+
+.team-page .display-5,
+.team-page .lead {
+  color: var(--app-text);
+}
+
+.team-page .lead.text-muted {
+  color: var(--app-text-muted) !important;
+}
+
+.team-page .team-card {
+  background: var(--app-surface-glass) !important;
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--app-border) !important;
+  color: var(--app-text);
+}
+
+.team-page .team-card h3,
+.team-page .team-card .text-muted {
+  color: var(--app-text) !important;
+}
+
+.team-page .team-card .text-muted.small {
+  color: var(--app-text-muted) !important;
+}
+
+.team-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12) !important;
+}
+
+.team-card-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}

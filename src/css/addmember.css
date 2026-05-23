@@ -1,0 +1,126 @@
+.member-form-bg {
+  background: url('../images/bg.png') no-repeat center center fixed;
+  background-size: cover;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(20px);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  color: white;
+}
+
+.glass-input {
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.glass-input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.glass-input:focus {
+  border-color: #f4e1c1;
+  background-color: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 0 10px rgba(244, 225, 193, 0.3);
+}
+
+/* Password strength indicator */
+.password-strength {
+  height: 4px;
+  margin-top: 8px;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+.password-strength.weak {
+  background: #ff4444;
+  width: 33%;
+}
+
+.password-strength.fair {
+  background: #ffbb33;
+  width: 66%;
+}
+
+.password-strength.strong {
+  background: #00C851;
+  width: 100%;
+}
+
+/* Email validation indicator */
+.email-valid {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #00C851;
+  display: none;
+}
+
+input:valid[type="email"] + .email-valid {
+  display: block;
+}
+
+.glow-button {
+  border: 1px solid #f4e1c1;
+  color: #f4e1c1;
+  position: relative;
+  transition: 0.3s;
+}
+
+.glow-button:hover {
+  background-color: #f4e1c1;
+  color: #1e2a38;
+  box-shadow: 0 0 15px #f4e1c1;
+}
+
+.glow-warning {
+  border: 1px solid #ffc107;
+  color: #ffc107;
+  transition: 0.3s;
+}
+
+.glow-warning:hover {
+  background-color: #ffc107;
+  color: #1e2a38;
+  box-shadow: 0 0 15px #ffc107;
+}
+
+.glow-danger {
+  box-shadow: 0 0 8px rgba(255, 0, 0, 0.5);
+}
+
+.toast {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 9999;
+  min-width: 250px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+  border: none;
+}
+
+.toast-success {
+  background-color: rgba(40, 167, 69, 0.9);
+  backdrop-filter: blur(10px);
+}
+
+.toast-body {
+  font-weight: 500;
+}
+
+/* RTL adjustments */
+[dir="rtl"] .email-valid {
+  right: auto;
+  left: 10px;
+}
+
+[dir="rtl"] input:valid[type="email"] + .email-valid {
+  left: 10px;
+  right: auto;
+}

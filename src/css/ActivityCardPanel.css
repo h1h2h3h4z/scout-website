@@ -1,0 +1,129 @@
+.acp {
+  padding: 1.25rem 1.5rem;
+  margin-top: 1rem;
+}
+
+.acp--empty {
+  padding: 1rem;
+  color: var(--app-text-muted);
+}
+
+.acp--compact {
+  margin-top: 0.75rem;
+  padding: 0.85rem 1rem;
+}
+
+.acp__header {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--app-border);
+}
+
+.acp__icon {
+  color: var(--app-primary);
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+}
+
+.acp__title {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--app-text);
+}
+
+.acp__id {
+  font-size: 0.75rem;
+  color: var(--app-text-dim);
+}
+
+.acp__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 0.75rem 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.acp-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.acp-field__label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--app-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.acp-field__value {
+  font-size: 0.9rem;
+  color: var(--app-text);
+  line-height: 1.4;
+}
+
+.acp__section {
+  margin-top: 1rem;
+}
+
+.acp__section-title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--app-primary);
+  margin-bottom: 0.5rem;
+}
+
+.acp-table {
+  color: var(--app-text);
+  --bs-table-bg: transparent;
+  --bs-table-border-color: var(--app-border);
+  font-size: 0.8rem;
+}
+
+.acp-table th {
+  color: var(--app-text-muted);
+  font-weight: 600;
+}
+
+.acp-list {
+  margin: 0;
+  padding-right: 1.1rem;
+  color: var(--app-text-muted);
+  font-size: 0.85rem;
+}
+
+.acp-list li {
+  margin-bottom: 0.25rem;
+}
+
+.acp__meta {
+  color: var(--app-text-dim);
+  margin-top: 0.75rem;
+}
+
+.acp__compact-hint {
+  font-size: 0.78rem;
+  color: var(--app-text-muted);
+}
+
+.act-card-staff-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin-top: 0.5rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: 8px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  background: rgba(74, 222, 128, 0.15);
+  border: 1px solid var(--app-border-strong);
+  color: var(--app-primary);
+  position: relative;
+  z-index: 7;
+  pointer-events: none;
+}
